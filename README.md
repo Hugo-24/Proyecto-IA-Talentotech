@@ -6,19 +6,19 @@ Proyecto final del curso de Inteligencia Artificial - Nivel Explorador de Talent
 
 **Control inteligente y predicción de ingresos personales**
 
-Este proyecto aplica el ciclo de vida de los datos a un caso de análisis de ingresos personales. El objetivo es construir un dataset, limpiarlo, almacenarlo, analizarlo, visualizarlo y finalmente aplicar un modelo de Machine Learning supervisado para predecir el valor de un ingreso.
+Este proyecto aplica el ciclo de vida de los datos a un caso de análisis y predicción de ingresos personales. El objetivo es construir un dataset, limpiarlo, almacenarlo, analizarlo, visualizarlo y finalmente aplicar modelos de Machine Learning supervisado para predecir el valor de un ingreso.
 
 La variable objetivo del proyecto es:
 
 `valor_ingreso`
 
-Esta variable se encuentra en la última columna del dataset final, ya que corresponde al valor que el modelo busca predecir.
+Esta variable se encuentra en la última columna del dataset final, ya que corresponde al valor que los modelos buscan predecir.
 
 ---
 
 ## Objetivo general
 
-Desarrollar un proceso completo de análisis de datos e implementación de un modelo de Machine Learning supervisado para predecir ingresos personales, aplicando las fases de recolección, limpieza, almacenamiento, análisis, visualización y modelado.
+Desarrollar un proceso completo de análisis de datos e implementación de modelos de Machine Learning supervisado para predecir ingresos personales, aplicando las fases de recolección, limpieza, almacenamiento, análisis, visualización, modelado y evaluación.
 
 ---
 
@@ -35,10 +35,10 @@ Durante el desarrollo se realizaron las siguientes etapas:
 * análisis descriptivo,
 * análisis diagnóstico,
 * visualización,
-* selección de técnica de Machine Learning,
-* implementación de un modelo de Regresión KNN.
+* selección de técnicas de Machine Learning,
+* implementación y comparación de modelos de regresión.
 
-El modelo seleccionado fue **K-Nearest Neighbors Regressor**, debido a que el problema consiste en predecir una variable numérica continua: `valor_ingreso`.
+El modelo final seleccionado fue **Gradient Boosting Regressor**, debido a que obtuvo el mejor desempeño general en la comparación de modelos.
 
 ---
 
@@ -241,38 +241,35 @@ El análisis causal queda planteado como una posible extensión futura si se cue
 
 ---
 
-## 9. Técnica de Machine Learning seleccionada
+## 9. Preparación para Machine Learning
 
-La técnica seleccionada fue:
-
-**Regresión KNN - K-Nearest Neighbors Regressor**
-
-Se eligió esta técnica porque el problema del proyecto corresponde a una tarea de **regresión supervisada**. La variable objetivo `valor_ingreso` es numérica y representa el monto de ingreso que se desea predecir.
-
-KNN predice el valor de un nuevo registro buscando los registros históricos más parecidos y calculando un promedio de los valores de sus vecinos más cercanos.
-
----
-
-## 10. Preparación para Machine Learning
-
-Antes de entrenar el modelo se realizaron los siguientes pasos:
+Antes de entrenar modelos se realizaron los siguientes pasos:
 
 * carga del dataset limpio final,
 * creación temporal de variables derivadas de `fecha_ingreso`,
 * separación entre variables predictoras y variable objetivo,
 * codificación de variables categóricas,
-* escalamiento de variables numéricas,
-* división de datos en entrenamiento y prueba.
+* escalamiento cuando el modelo lo requería,
+* división entre datos de entrenamiento y prueba,
+* validación aleatoria y validación temporal.
 
 Las variables temporales derivadas de `fecha_ingreso` se usaron únicamente dentro del proceso de modelado. No se agregaron de forma permanente al dataset limpio final.
 
+Variables temporales usadas en el modelado:
+
+* `mes_ingreso`,
+* `anio_ingreso`,
+* `periodo_ordinal`,
+* `mes_sin`,
+* `mes_cos`.
+
 ---
 
-## 11. Modelo de Regresión KNN
+## 10. Primer modelo: Regresión KNN
 
-Se implementó un modelo supervisado usando `KNeighborsRegressor`.
+Inicialmente se implementó un modelo supervisado usando `KNeighborsRegressor`.
 
-Se probaron diferentes valores de K:
+Se probaron varios valores de K:
 
 * K = 3
 * K = 5
@@ -280,33 +277,86 @@ Se probaron diferentes valores de K:
 * K = 9
 * K = 11
 
-El mejor resultado se obtuvo con:
+El primer mejor resultado se obtuvo con K = 11.
 
-| Métrica |            Resultado |
-| ------- | -------------------: |
-| Mejor K |                   11 |
-| MAE     |           981.621,23 |
-| MSE     | 2.125.123.908.295,20 |
-| RMSE    |         1.457.780,47 |
-| R²      |               0,5238 |
+Posteriormente se realizó una comparación más completa entre varios escenarios:
 
-Interpretación:
+* modelo completo,
+* modelo sin `identificador_persona`,
+* modelo sin `identificador_persona` ni `detalle_ingreso`,
+* modelo con validación temporal.
 
-* El modelo explica aproximadamente el 52,38% de la variabilidad de `valor_ingreso`.
-* El error absoluto medio fue de aproximadamente $981.621.
-* El RMSE fue de aproximadamente $1.457.780.
-* El modelo funciona mejor para ingresos bajos y medios.
-* El modelo presenta mayor dificultad para predecir ingresos muy altos o atípicos.
+El mejor resultado de KNN se obtuvo con:
 
-Archivo generado:
+| Métrica         |         Resultado |
+| --------------- | ----------------: |
+| Mejor escenario | Sin ID ni Detalle |
+| Mejor K         |                21 |
+| MAE             |          $948.804 |
+| RMSE            |        $1.397.083 |
+| R²              |            0,5627 |
 
-`resultados_modelo_knn_ingresos.xlsx`
+Este resultado mostró que eliminar variables poco útiles para la distancia, como el identificador de persona y el detalle textual, mejoró el rendimiento del modelo KNN.
 
 ---
 
-## 12. Métricas utilizadas
+## 11. Comparación de modelos de regresión
 
-Para evaluar el modelo se usaron métricas estándar de regresión:
+Después de KNN, se compararon varios modelos de regresión:
+
+* Baseline con promedio,
+* KNN,
+* Decision Tree,
+* Random Forest,
+* Extra Trees,
+* Gradient Boosting,
+* HistGradientBoosting,
+* XGBoost.
+
+El objetivo fue determinar si un modelo más avanzado podía mejorar la predicción de `valor_ingreso`.
+
+---
+
+## 12. Modelo final seleccionado: Gradient Boosting Regressor
+
+El mejor modelo general fue:
+
+**Gradient Boosting Regressor**
+
+Resultados en validación aleatoria:
+
+| Métrica |                Resultado |
+| ------- | -----------------------: |
+| MAE     |                 $924.683 |
+| MSE     | 1.820.394.000.000 aprox. |
+| RMSE    |               $1.349.220 |
+| R²      |                   0,5921 |
+
+Resultados en validación temporal:
+
+| Métrica |  Resultado |
+| ------- | ---------: |
+| MAE     |   $962.732 |
+| RMSE    | $1.522.477 |
+| R²      |     0,5423 |
+
+Interpretación:
+
+* El modelo explica aproximadamente el 59,21% de la variabilidad de `valor_ingreso` en validación aleatoria.
+* En validación temporal el rendimiento baja, lo cual es esperable porque predecir un año futuro es más difícil.
+* El modelo supera al baseline, KNN, Random Forest y otros modelos probados.
+* El modelo funciona mejor para ingresos bajos y medios.
+* El modelo presenta mayor dificultad con ingresos atípicamente altos.
+
+Archivo generado:
+
+`comparacion_modelos_avanzados_ingresos.xlsx`
+
+---
+
+## 13. Métricas utilizadas
+
+Para evaluar los modelos se usaron métricas estándar de regresión:
 
 | Métrica | Descripción                                                                                        |
 | ------- | -------------------------------------------------------------------------------------------------- |
@@ -317,21 +367,36 @@ Para evaluar el modelo se usaron métricas estándar de regresión:
 
 ---
 
-## 13. Conclusiones del modelo
+## 14. Importancia de variables
 
-El modelo de Regresión KNN permitió construir una primera aproximación predictiva para estimar ingresos personales.
+Los modelos basados en árboles permitieron revisar la importancia de las variables.
 
-El mejor desempeño se obtuvo con K = 11, lo cual indica que usar un número mayor de vecinos ayudó a suavizar la predicción y reducir el error.
+Las variables más influyentes estuvieron relacionadas con:
 
-Aunque el modelo no predice perfectamente todos los casos, sí logra capturar patrones generales en los datos. Su desempeño es aceptable para un proyecto introductorio, especialmente considerando que el dataset contiene valores atípicos altos y diferentes perfiles de ingreso.
+* `categoria_ingreso_Salario formal`,
+* `categoria_ingreso_Rentas`,
+* `categoria_ingreso_Rentabilidad de inversiones`,
+* `categoria_ingreso_Otros ingresos`,
+* variables temporales derivadas como `periodo_ordinal`.
 
-Una limitación importante es que KNN es sensible a la escala de las variables y a los valores atípicos. Por esta razón, fue necesario aplicar escalamiento y realizar una evaluación cuidadosa de los errores.
+El resultado muestra que la categoría del ingreso es el factor más relevante para estimar `valor_ingreso`.
+
+---
+
+## 15. Conclusiones del modelo
+
+El modelo final seleccionado fue Gradient Boosting Regressor porque obtuvo el mejor desempeño general entre los modelos evaluados.
+
+Aunque se probó XGBoost como alternativa más avanzada, no logró superar significativamente a Gradient Boosting en este dataset. Esto demuestra que un modelo más complejo no siempre garantiza mejores resultados.
+
+El rendimiento final es razonable para un proyecto introductorio, especialmente porque el dataset presenta alta variabilidad y valores atípicos altos en la variable objetivo.
+
+El modelo no debe interpretarse como una solución perfecta, sino como una primera aproximación predictiva útil para analizar y estimar ingresos personales a partir de datos históricos.
 
 ---
 
 ## Estructura del repositorio
 
-```text
 Proyecto-IA-Talentotech/
 ├── codigo/
 ├── datos/
@@ -340,22 +405,30 @@ Proyecto-IA-Talentotech/
 │   └── procesados/
 │       └── ingresos_personales_limpio_final.xlsx
 ├── documentos/
+│   ├── Brindados/
 │   ├── Proyecto IA basico.pdf
 │   ├── Proyecto_2_KNN_Ingresos_Personales.docx
-│   └── Regresion-KNN-para-la-prediccion-de-ingresos-personales.pdf
+│   ├── Regresion-KNN-para-la-prediccion-de-ingresos-personales.pdf
+│   ├── Random-Forest-para-la-prediccion-de-ingresos-personales.pdf
+│   └── XGBoost-para-la-prediccion-de-ingresos-personales.pdf
 ├── graficas/
 │   ├── ciclo_vida_datos/
 │   └── modelo_machine_learning/
+│       ├── Version 1/
+│       ├── Version 2/
+│       ├── Version 3 - Comparacion modelos/
+│       └── Version 4 - Modelos avanzados/
 ├── notebooks/
 │   └── ciclo_vida_datos_y_modelo.ipynb
 ├── reportes/
 │   ├── almacenamiento_datasets.xlsx
 │   ├── analisis_descriptivo_ingresos.xlsx
 │   ├── analisis_diagnostico_ingresos.xlsx
-│   ├── resumen_visualizaciones_ingresos.xlsx
-│   └── resultados_modelo_knn_ingresos.xlsx
+│   ├── resultados_modelo_knn_ingresos.xlsx
+│   ├── comparacion_modelos_knn_ingresos.xlsx
+│   ├── comparacion_modelos_regresion_ingresos.xlsx
+│   └── comparacion_modelos_avanzados_ingresos.xlsx
 └── README.md
-```
 
 ---
 
@@ -375,7 +448,7 @@ Contiene el dataset limpio final utilizado para análisis, visualización y mode
 
 ### `documentos/`
 
-Contiene documentos del proyecto, guías, informe base y presentación sobre la técnica KNN.
+Contiene documentos del proyecto, guías, informes base y presentaciones sobre técnicas de Machine Learning.
 
 ### `graficas/ciclo_vida_datos/`
 
@@ -383,11 +456,7 @@ Contiene las visualizaciones generadas durante el análisis descriptivo, diagnó
 
 ### `graficas/modelo_machine_learning/`
 
-Contiene las visualizaciones del modelo KNN:
-
-* RMSE según K,
-* valores reales vs predicciones,
-* distribución de errores.
+Contiene las visualizaciones generadas durante el proceso de modelado y comparación de modelos.
 
 ### `notebooks/`
 
@@ -402,8 +471,9 @@ Contiene archivos Excel generados durante el proceso:
 * resumen de almacenamiento,
 * análisis descriptivo,
 * análisis diagnóstico,
-* resumen de visualizaciones,
-* resultados del modelo KNN.
+* resultados de KNN,
+* comparación de modelos,
+* comparación de modelos avanzados.
 
 ---
 
@@ -417,6 +487,7 @@ Contiene archivos Excel generados durante el proceso:
 * seaborn
 * openpyxl
 * scikit-learn
+* xgboost
 * Excel
 * GitHub
 * Gamma
@@ -431,6 +502,7 @@ Contiene archivos Excel generados durante el proceso:
 * `seaborn`
 * `openpyxl`
 * `scikit-learn`
+* `xgboost`
 
 ---
 
