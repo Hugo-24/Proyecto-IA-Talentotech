@@ -1,0 +1,156 @@
+<https://gamma.app/>
+
+Técnicas de limpieza de datos
+
+Técnicas de limpieza de datos
+
+Técnica 1
+Eliminación de registros duplicados
+● Descripción:
+Identifica y elimina registros duplicados en el dataset.
+● ¿Cuándo aplicarla?
+Cuando encuentras múltiples filas con exactamente la misma información y no son necesarios para el análisis.
+● Método:
+En herramientas como Python y R, funciones como |drop_duplicates()| en pandas pueden ayudarte a eliminar duplicados rápidamente.
+Ejemplo rápido
+
+|
+df = df.drop_duplicates()
+
+|
+
+Técnica 2
+Tratamiento de valores faltantes
+*● Descripción:* Gestiona los valores nulos o vacíos que pueden distorsionar el análisis.
+● Opciones comunes:
+Eliminación de registros
+Si la cantidad de valores faltantes es baja y no afecta el análisis.
+Imputación
+Relleno con la media, mediana o moda, o usando métodos más avanzados como regresiones o algoritmos de machine learning.
+
+*● ¿Cuándo aplicarla?* Cuando faltan datos críticos para el análisis.
+
+Técnica 3
+Estandarización y normalización de datos
+*● Descripción:* Convierte los datos a un rango o escala común para compararlos.
+● Técnicas:
+Estandarización
+Ajusta datos para que tengan una media de 0 y desviación estándar de 1.
+Normalización
+Escala los datos a un rango específico, como de 0 a 1.
+
+*● ¿Cuándo aplicarla?* Antes de aplicar algoritmos sensibles a escalas de datos, como los de machine learning.
+
+Técnica 4
+Corrección de errores tipográficos y ortográficos
+● Descripción:
+Corrige errores en nombres o entradas de texto.
+● Método:
+Usa scripts automáticos o herramientas de procesamiento de lenguaje natural para identificar y corregir errores tipográficos.
+● ¿Cuándo aplicarla?
+Especialmente útil para datos categóricos donde la uniformidad es crucial.
+Ejemplo
+Buenso Aires → *Buenos Aires*
+Mexcio → *México*
+Colomba → *Colombia*
+
+Técnica 5
+Estandarización de formatos
+
+● Descripción
+Asegura que los datos tengan un formato uniforme, especialmente en fechas, horas y valores categóricos.
+
+● Ejemplo
+Cambiar todas las fechas al formato ISO (YYYY-MM-DD) o asegurarse de que el mismo tipo de producto tenga siempre la misma categoría.
+
+● ¿Cuándo aplicarla?
+Cuando encuentras inconsistencias en el formato de los datos.
+
+Técnica 6
+Manejo de valores atípicos (outliers)
+*● Descripción:* Identifica y gestiona valores extremos que podrían influir en el análisis.
+● Métodos:
+
+Eliminación de outliers
+Si son claramente errores.
+
+Transformación
+Aplicar una transformación logarítmica o de raíces.
+
+Imputación
+Reemplazar con valores promedio.
+
+*● ¿Cuándo aplicarla?* Cuando los datos incluyen valores anormalmente altos o bajos que pueden distorsionar los resultados.
+
+Técnica 7
+Transformación de datos categóricos
+*● Descripción:* Convierte variables categóricas en variables numéricas para hacerlas compatibles con el análisis.
+● Métodos:
+One-Hot Encoding
+Crea columnas binarias para cada categoría.
+Color
+	
+Rojo
+	
+Azul
+	
+Verde
+Rojo
+	
+1
+	
+0
+	
+0
+Azul
+	
+0
+	
+1
+	
+0
+
+Label Encoding
+Asigna un número a cada categoría.
+Categoría
+	
+Valor
+Rojo
+	
+0
+Azul
+	
+1
+Verde
+	
+2
+
+*● ¿Cuándo aplicarla?* Cuando trabajas con algoritmos que solo manejan valores numéricos.
+
+Técnica 8
+Eliminación de datos irrelevantes
+● Descripción:
+Remueve columnas o registros que no son relevantes para el análisis.
+------------------------------------------------------------------------
+● ¿Cuándo aplicarla?
+Si encuentras datos que no agregan valor al análisis o pueden introducir ruido.
+
+Técnica 9
+Reestructuración de datos (Data Wrangling)
+*● Descripción:* Cambia el formato de los datos para optimizar su uso en análisis o visualización.
+● Ejemplos:
+1
+Pivoteo de datos
+Cambiar de un formato largo a ancho o viceversa.
+2
+Agrupación y agregación
+Agrupar por categorías y calcular promedios o totales.
+
+*● ¿Cuándo aplicarla?* Para facilitar la visualización o análisis de conjuntos de datos complejos.
+
+Hecho con
+
+<https://gamma.app/>
+
+
+

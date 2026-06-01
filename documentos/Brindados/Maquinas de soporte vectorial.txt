@@ -1,0 +1,115 @@
+<https://gamma.app/>
+
+Maquinas de Soporte Vectorial
+
+
+¿Qué son las Máquinas de Soporte Vectorial?
+Idea Básica
+🧠 Las máquinas de soporte vectorial (SVM) son modelos de aprendizaje supervisado que buscan separar categorías de la forma más eficiente posible. Su objetivo es encontrar la frontera que maximiza la distancia entre las clases.
+Conceptos Clave
+Hiperplano
+Es la frontera que separa las clases: una línea en 2D, un plano en 3D o su equivalente en más dimensiones.
+Vectores de Soporte
+Son los puntos más cercanos a la frontera y los que determinan su posición.
+Margen
+Es la distancia entre la frontera de decisión y los puntos más cercanos de cada clase.
+Kernel Trick
+Permite transformar datos no lineales a un espacio donde sí se puedan separar mejor.
+Casos de Uso
+Clasificación de Emails 📧
+Detecta si un correo es spam o no spam aprendiendo patrones de palabras.
+Reconocimiento de Imágenes 🖼️
+Ayuda a identificar rostros, animales u otros objetos dentro de imágenes.
+Medicina 🧬
+Se usa en diagnósticos como sano vs. enfermo, por ejemplo en detección de cáncer.
+Finanzas 💳
+Permite detectar fraude en transacciones y otros comportamientos sospechosos.
+Ventajas y Desventajas
+✅ Ventajas
+
+  *
+    Muy efectivo en espacios de alta dimensión
+
+  *
+    Funciona bien con pocos datos
+
+  *
+    Flexible gracias al uso de kernels
+
+❌ Desventajas
+
+  *
+    Puede ser difícil de interpretar
+
+  *
+    Puede ser lento con muchos datos
+
+  *
+    Elegir el kernel correcto no siempre es trivial
+
+Ejemplo sencillo 
+Supón que tienes datos de estudiantes:
+Horas de estudio
+	
+Resultado
+2
+	
+Reprobado
+4
+	
+Reprobado
+6
+	
+Aprobado
+8
+	
+Aprobado
+
+👉 La SVM encontraría un punto (por ejemplo, 5 horas) que mejor separa ambas clases.
+
+Cómo la SVM Encuentra la Frontera Óptima
+
+Hiperplano óptimo
+
+Maximizar margen
+
+Vectores soporte
+
+Plot inicial
+
+Este diagrama ilustra visualmente el proceso que sigue una Máquina de Soporte Vectorial para definir la frontera de decisión más efectiva, garantizando la máxima separación entre las categorías de datos y minimizando los errores de clasificación.
+
+
+
+Generaremos datos donde 'edad' y 'dosis de medicamento' son características, y el resultado es si el paciente 'mejora' o 'no mejora'.
+¡Excelente! El modelo SVM se ha entrenado correctamente y ha obtenido una precisión del 1.00 en el conjunto de prueba, lo cual indica que pudo clasificar perfectamente los pacientes en este conjunto. La gráfica generada muestra lo siguiente:
+
+  *
+    *Puntos de los Pacientes:* Los puntos azules representan a los pacientes que 'No Mejoran' y los puntos rojos a los que 'Mejoran'.
+
+  *
+    *Límite de Decisión:* La región de colores (azul y rojo difuminado) muestra cómo el modelo SVM ha dividido el espacio de características (Edad vs. Dosis de Medicamento) para clasificar a los pacientes. La línea que separa estas dos regiones es el límite de decisión del SVM.
+
+  *
+    *Vectores de Soporte:* Los puntos rodeados por un círculo verde son los 'vectores de soporte'. Estos son los puntos de datos cruciales más cercanos al límite de decisión que definen el hiperplano. Son fundamentales para la construcción del modelo SVM.
+
+En resumen, la visualización te permite ver cómo, basándose en la edad y la dosis del medicamento, el modelo puede predecir si un paciente mejorará o no, y qué pacientes específicos ('vectores de soporte') fueron clave para definir esa separación.
+
+Interpretación del Modelo SVM
+El Límite de Decisión
+¿Qué nos dice la pendiente negativa?
+El límite de decisión (la frontera entre las áreas azul y roja) tiene una pendiente negativa, lo que significa que a mayor edad del paciente, una dosis de medicamento relativamente menor es suficiente para que el modelo lo clasifique en la categoría de 'Mejora' (zona roja).
+Análisis Detallado
+Para ser más específico:
+
+  *
+    Pacientes más jóvenes (menor edad): Para que el modelo los clasifique como 'Mejora', se requiere una dosis de medicamento más alta.
+
+  *
+    Pacientes de mayor edad (mayor edad): Para que el modelo los clasifique como 'Mejora', se requiere una dosis de medicamento relativamente más baja en comparación con los pacientes jóvenes. Es decir, el umbral de dosis necesario para cruzar al área de 'Mejora' disminuye a medida que la edad aumenta.
+
+Resumen Clave
+
+En resumen, la combinación de 'mayor edad' con 'dosis relativamente baja' tiende a mover al paciente hacia la clasificación de 'Mejora', mientras que la combinación de 'menor edad' con 'dosis relativamente baja' los mantendría en la clasificación de 'No Mejora'.
+
+

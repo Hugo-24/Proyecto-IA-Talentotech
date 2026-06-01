@@ -1,0 +1,139 @@
+<https://gamma.app/>
+
+¿Qué es el Análisis Prescriptivo?
+
+¿Qué es el Análisis Prescriptivo?
+El análisis prescriptivo es el tipo más avanzado de análisis en la Ciencia de Datos. A diferencia del análisis descriptivo (qué ocurrió) o predictivo (qué podría ocurrir), el análisis prescriptivo *recomienda acciones concretas* para lograr el mejor resultado posible.
+Combina datos, algoritmos matemáticos y modelos de negocio para sugerir la mejor decisión en cada situación.
+
+Preguntas que Responde
+
+La pregunta clave
+*¿Qué deberíamos hacer?*
+Esta es la pregunta fundamental que responde la analítica prescriptiva.
+
+El enfoque
+Sugiere acciones óptimas basadas en datos y modelos matemáticos avanzados.
+
+El objetivo
+Identificar la mejor decisión posible considerando todas las restricciones y variables del negocio.
+
+Etapas Clave del Análisis Prescriptivo
+Implementar el análisis prescriptivo es un proceso estructurado que garantiza la efectividad de las recomendaciones generadas.
+
+1. Definición del Problema
+Identificar claramente el desafío o la oportunidad de negocio que se desea optimizar.
+
+2. Recolección y Preparación de Datos
+Compilar y limpiar datos relevantes de diversas fuentes internas y externas.
+
+3. Desarrollo del Modelo
+Construir modelos matemáticos (optimización, simulación, árboles de decisión) para analizar las interacciones.
+
+4. Generación de Recomendaciones
+Utilizar el modelo para producir las acciones más óptimas y sus resultados esperados.
+
+5. Implementación y Monitoreo
+Poner en práctica las recomendaciones y supervisar continuamente su impacto y ajustar si es necesario.
+
+Técnicas Principales del Análisis Prescriptivo
+El análisis prescriptivo utiliza diversas técnicas matemáticas y computacionales para recomendar acciones óptimas:
+01
+Optimización matemática
+Encuentra la mejor solución considerando restricciones
+02
+Árboles de decisión
+Evalúa alternativas con probabilidades y beneficios
+03
+Simulación de escenarios
+Prueba decisiones antes de implementarlas
+04
+Reglas de negocio optimizadas
+Automatiza recomendaciones basadas en datos
+
+Optimización: Encontrar la Mejor Solución
+Programación Lineal
+La técnica más común en análisis prescriptivo. Se utiliza para encontrar la mejor solución posible considerando restricciones del negocio.
+Ejemplo práctico
+Una empresa tiene:
+
+  *
+    Presupuesto limitado
+
+  *
+    Dos productos para fabricar
+
+  *
+    Recursos de producción limitados
+
+La programación lineal ayuda a decidir cuántas unidades de cada producto producir para *maximizar la ganancia* respetando todas las restricciones.
+
+Árboles de Decisión para Decisiones Estratégicas
+Representación visual
+Los árboles de decisión representan decisiones posibles, probabilidades de eventos futuros y resultados esperados de cada alternativa.
+Valor esperado
+Se basan en el concepto de valor esperado para elegir la alternativa con mayor beneficio esperado.
+Ejemplo de uso
+Una empresa debe decidir si lanzar un producto nuevo o hacer primero un estudio de mercado. El árbol muestra qué decisión genera mayor beneficio esperado.
+
+Simulación de Escenarios: Probar Antes de Actuar
+Simulación de Monte Carlo
+Una técnica común que genera miles de escenarios posibles para probar diferentes decisiones antes de implementarlas.
+Caso de uso
+Una empresa quiere decidir cuánto inventario comprar. La simulación genera miles de escenarios de demanda y permite ver qué cantidad minimiza pérdidas o costos totales.
+Así se puede tomar la decisión más robusta sin riesgos reales.
+
+Reglas de Negocio Optimizadas
+
+Datos de entrada
+Información del cliente, comportamiento y contexto actual
+
+Reglas automáticas
+Lógica basada en modelos optimizados
+
+Acción recomendada
+La mejor decisión para cada situación específica
+Ejemplos en marketing
+
+  *
+    Si el cliente compra frecuentemente → ofrecer descuento del 5%
+
+  *
+    Si el cliente no compra hace 3 meses → enviar promoción especial
+
+  *
+    Si el carrito está abandonado → enviar recordatorio personalizado
+
+El Futuro de la Toma de Decisiones
+
+    El análisis prescriptivo transforma datos en *acciones concretas* que impulsan resultados medibles en el negocio.
+
+Ventaja competitiva
+Las organizaciones que adoptan analítica prescriptiva obtienen mejores resultados operacionales
+Decisión optimizada
+Recomendaciones basadas en matemáticas y datos, no en intuición
+Automatización inteligente
+Sistemas que aprenden y mejoran continuamente sus recomendaciones
+Expandir
+
+Etapas Clave del Análisis Prescriptivo
+
+Implementar el análisis prescriptivo es un proceso estructurado que
+garantiza la efectividad de las recomendaciones generadas. 1. Definición
+del Problema Identificar claramente el desafío o la oportunidad de
+negocio que se desea optimizar. 2. Recolección y Preparación de Datos
+Compilar y limpiar datos relevantes de diversas fuentes internas y
+externas. 3. Desarrollo del Modelo Construir modelos matemáticos
+(optimización, simulación, árboles de decisión) para analizar las
+interacciones. 4. Generación de Recomendaciones Utilizar el modelo para
+producir las acciones más óptimas y sus resultados esperados. 5.
+Implementación y Monitoreo Poner en práctica las recomendaciones y
+supervisar continuamente su impacto y ajustar si es necesario.
+
+Hecho con
+
+<https://gamma.app/>
+
+¿Qué es el Análisis Prescriptivo? | Gamma
+
+

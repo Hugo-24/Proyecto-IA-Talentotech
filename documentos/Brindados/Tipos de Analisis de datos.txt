@@ -1,0 +1,220 @@
+<https://gamma.app/>
+
+TIPOS DE ANÁLISIS DE DATOS
+
+TIPOS DE ANÁLISIS DE DATOS
+
+--- 2
+1. Análisis Exploratorio (EDA)
+Objetivo: Descubrir patrones, relaciones y anomalías en los datos sin una hipótesis previa.
+Pregunta que responde: ¿Qué hay en los datos?
+Técnicas principales:
+
+  *
+    Estadística descriptiva básica
+
+  *
+    Visualización (histogramas, boxplots, scatter plots)
+
+  *
+    Análisis de correlación
+
+  *
+    Detección de valores atípicos
+
+Herramientas:
+
+  *
+    Microsoft Excel
+
+  *
+    Google Sheets
+
+  *
+    Python (Pandas, Matplotlib, Seaborn)
+
+  *
+    R
+
+  *
+    Power BI
+
+  *
+    Tableau
+
+--- 3
+1. Análisis Descriptivo
+Objetivo: Resumir y describir lo que ocurrió en el pasado.
+Pregunta que responde: ¿Qué pasó?
+Técnicas principales:
+
+  *
+    Media, mediana y desviación estándar
+
+  *
+    Indicadores clave (KPIs)
+
+  *
+    Tablas dinámicas
+
+  *
+    Reportes y dashboards
+
+Herramientas:
+
+  *
+    Excel
+
+  *
+    SQL
+
+  *
+    Power BI
+
+  *
+    Tableau
+
+--- 4
+1. Análisis Diagnóstico
+Objetivo: Identificar las causas de un resultado o problema.
+Pregunta que responde: ¿Por qué pasó?
+Técnicas principales:
+
+  *
+    Análisis de causa raíz (Ishikawa)
+
+  *
+    Drill-down
+
+  *
+    Segmentación
+
+  *
+    Comparaciones históricas
+
+  *
+    Análisis de correlación
+
+Herramientas:
+
+  *
+    SQL
+
+  *
+    Power BI
+
+  *
+    Python
+
+  *
+    Minitab
+
+--- 5
+1. Análisis Causal
+Objetivo: Determinar relaciones causa–efecto entre variables.
+Pregunta que responde: ¿Qué provoca qué?
+Técnicas principales:
+
+  *
+    Experimentos A/B
+
+  *
+    Modelos de regresión
+
+  *
+    Diseño experimental
+
+  *
+    Modelos econométricos
+
+Herramientas:
+
+  *
+    Python (Statsmodels, Scikit-learn)
+
+  *
+    R
+
+  *
+    SPSS
+
+  *
+    Stata
+
+--- 6
+1. Análisis Predictivo
+Objetivo: Anticipar eventos futuros basándose en datos históricos.
+Pregunta que responde: ¿Qué pasará?
+Técnicas principales:
+
+  *
+    Machine Learning
+
+  *
+    Regresión
+
+  *
+    Árboles de decisión
+
+  *
+    Series temporales
+
+  *
+    Redes neuronales
+
+Herramientas:
+
+  *
+    Python (Scikit-learn, TensorFlow)
+
+  *
+    R
+
+  *
+    SAS
+
+  *
+    Microsoft Azure (Azure ML)
+
+--- 7
+1. Análisis Prescriptivo
+Objetivo: Recomendar acciones óptimas para alcanzar un objetivo.
+Pregunta que responde: ¿Qué debemos hacer?
+Técnicas principales:
+
+  *
+    Optimización matemática
+
+  *
+    Simulación
+
+  *
+    Programación lineal
+
+  *
+    Algoritmos heurísticos
+
+  *
+    Sistemas de recomendación
+
+Herramientas:
+
+  *
+    Python (PuLP, Pyomo)
+
+  *
+    IBM (Decision Optimization)
+
+  *
+    Solver (Excel)
+
+  *
+    Gurobi
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma
+
+

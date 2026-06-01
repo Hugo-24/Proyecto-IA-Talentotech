@@ -1,0 +1,53 @@
+<https://gamma.app/>
+
+Definición de Análisis Causal
+
+
+Definición de Análisis Causal
+Se define como el proceso de estudiar los datos para determinar la raíz de un resultado o un problema. Su objetivo principal es comprender el mecanismo que conecta una variable independiente (la causa) con una variable dependiente (el efecto).
+El análisis causal es una metodología de investigación y resolución de problemas que busca ir más allá de la simple observación de hechos para identificar *por qué sucede algo*. En lugar de solo notar que dos eventos ocurren al mismo tiempo (correlación), el análisis causal intenta establecer una relación directa de causa y efecto.
+
+Regresión Lineal
+La regresión lineal es una técnica estadística que busca encontrar la relación numérica entre dos cosas para poder predecir una basándose en la otra. En términos sencillos: es trazar una línea recta que pase lo más cerca posible de un grupo de puntos en un gráfico, para entender la tendencia y adivinar qué pasará después.
+Imagina que tienes un puesto de helados y quieres saber cuántos vas a vender mañana. Notas que hay una relación clara: cuanto más calor hace, más helados vendes.
+1
+Tus datos
+Miras los días pasados.
+
+  *
+    A 20°C vendiste 10 helados.
+
+  *
+    A 25°C vendiste 15 helados.
+
+  *
+    A 30°C vendiste 20 helados.
+
+2
+La "Línea"
+Si pones estos puntos en un mapa, verás que forman casi una fila perfecta hacia arriba. La regresión lineal dibuja esa línea exacta.
+3
+La Predicción
+Si el pronóstico dice que mañana hará 35°C, sigues la línea en tu gráfico y verás que probablemente vendas *25 helados*.
+4
+Covarianza
+Mide cómo se mueven dos variables juntas.
+
+Covarianza: Ejemplo Práctico
+Covarianza Positiva
+Si cuando sube la temperatura, sube la venta de helados, tienen una *covarianza positiva*.
+Covarianza Negativa
+Si una sube y la otra baja (como el precio de un producto y sus ventas), es *negativa*.
+
+Venta de helados (unidades)
+
+Ventas por precio alto (unidades)
+051015202520°C20°C25°C25°C30°C30°C35°C35°CTemperatura (°C)Temperatura (°C)
+
+El gráfico ilustra ambos tipos de covarianza: la venta de helados sube con la temperatura (*covarianza positiva*), mientras que las ventas de un producto con precio alto bajan a medida que sube la temperatura (*covarianza negativa*).
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma

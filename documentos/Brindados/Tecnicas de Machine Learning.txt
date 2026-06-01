@@ -1,0 +1,128 @@
+<https://gamma.app/>
+
+Técnicas de Machine Learning y Deep Learning
+
+Técnicas de Machine Learning y Deep Learning
+Una guía completa para dominar los algoritmos que impulsan la inteligencia artificial moderna
+
+¿Qué es el Machine Learning?
+El Machine Learning es una rama de la inteligencia artificial que permite a las computadoras aprender de los datos sin ser programadas explícitamente. Utiliza algoritmos para identificar patrones, tomar decisiones y mejorar con la experiencia.
+Existen tres paradigmas principales: supervisado, no supervisado y aprendizaje por refuerzo, cada uno con aplicaciones específicas en la industria moderna.
+
+Aprendizaje Supervisado
+Entrena con datos etiquetados para predecir resultados
+
+Clasificación
+Predecir categorías o clases discretas
+
+Regresión
+Predecir valores numéricos continuos
+Esta técnica es fundamental cuando tienes datos históricos con respuestas conocidas y deseas aplicar ese conocimiento a nuevos casos.
+
+Algoritmos de Clasificación
+01
+Regresión Logística
+Detectar spam en correos electrónicos clasificando como legítimo o no deseado
+02
+SVM (Máquinas de Soporte Vectorial)
+Clasificación precisa de imágenes en categorías como 'gatos' o 'perros'
+03
+Redes Neuronales Artificiales (ANNs)
+Diagnóstico de enfermedades mediante análisis de imágenes médicas
+04
+K-Nearest Neighbors (KNN)
+Recomendación de productos personalizados según preferencias del usuario
+05
+Árboles de Decisión / Random Forest
+Evaluación de crédito aprobando o rechazando solicitudes según historial financiero
+06
+Naive Bayes
+Análisis de sentimientos en redes sociales para detectar opiniones positivas o negativas
+
+Algoritmos de Regresión
+Predecir valores numéricos continuos
+
+  *
+    *Regresión Lineal:* Predecir el precio de una casa según su tamaño y ubicación geográfica
+
+  *
+    *Regresión Polinómica:* Estimar el crecimiento poblacional considerando factores complejos
+
+  *
+    *Redes Neuronales Profundas:* Predicción del precio de acciones en el mercado bursátil
+
+Aprendizaje No Supervisado
+Descubre patrones ocultos sin etiquetas previas
+
+Clustering
+Agrupamiento de datos similares
+
+Reducción de Dimensionalidad
+Optimizar grandes volúmenes de datos
+
+Detección de Anomalías
+Identificar casos atípicos
+
+Clustering y Reducción de Dimensionalidad
+K-Means
+Segmentación de clientes según comportamiento de compra para estrategias de marketing personalizadas
+DBSCAN
+Detección de comunidades en redes sociales identificando grupos de usuarios con intereses similares
+Clustering Jerárquico
+Agrupar especies según similitud genética para estudios de evolución biológica
+------------------------------------------------------------------------
+
+PCA (Componentes Principales)
+Reducción de variables en imágenes para optimizar reconocimiento facial
+
+t-SNE
+Visualización de datos complejos proyectados en espacios 2D o 3D
+
+Autoencoders
+Compresión de imágenes sin pérdida significativa de calidad visual
+
+Detección de Anomalías
+
+Isolation Forest
+Detectar fraudes en transacciones bancarias identificando patrones inusuales de comportamiento
+
+LOF (Local Outlier Factor)
+Identificar fallas en sensores industriales mediante análisis de desviaciones del comportamiento normal
+
+Aprendizaje por Refuerzo
+Toma decisiones mediante prueba y error en un entorno
+
+Q-Learning
+Enseñar a un robot a navegar en un entorno desconocido mediante recompensas
+
+Deep Q Networks (DQN)
+Crear agentes de videojuegos que aprenden a jugar solo optimizando puntuaciones
+
+Políticas (PPO, A3C)
+Optimizar rutas de entrega para minimizar costos y tiempo de transporte
+
+Deep Learning: Aprendizaje Profundo
+Redes Convolucionales (CNNs)
+Diagnóstico médico avanzado mediante análisis de imágenes de rayos X y resonancias magnéticas
+Redes Recurrentes (RNNs, LSTM, GRU)
+Predicción de texto en teclados móviles aprendiendo patrones de escritura del usuario
+Redes Generativas (GANs)
+Creación de imágenes hiperrealistas falsas indistinguibles de fotografías reales
+Transformers (GPT, BERT)
+Chatbots avanzados como ChatGPT con comprensión y generación de lenguaje natural
+------------------------------------------------------------------------
+Cuándo Usar Cada Técnica
+*Clasificación:* Predecir categorías o clases discretas
+*Regresión:* Predecir valores numéricos continuos
+*Clustering:* Agrupar datos sin etiquetas previas
+*Reducción de dimensionalidad:* Simplificar grandes volúmenes de datos
+*Detección de anomalías:* Encontrar fraudes o errores
+*Aprendizaje por refuerzo:* Aprender decisiones en entornos
+*Deep Learning:* Tareas complejas con imágenes, texto o audio
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma
+

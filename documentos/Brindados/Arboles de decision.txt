@@ -1,0 +1,126 @@
+<https://gamma.app/>
+
+Árboles de Decisión: El Mapa Inteligente para la Ciencia de Datos
+
+Árboles de Decisión: El Mapa Inteligente para la Ciencia de Datos
+Descubre cómo transformar datos complejos en decisiones claras y accionables
+Algoritmo CART es *"Classification and Regression Trees" (1984)*
+
+¿Qué es un Árbol de Decisión?
+
+Modelo de Flujo Inteligente
+Como un diagrama de flujo interactivo que guía decisiones paso a paso, imitando el razonamiento humano
+
+Aprendizaje Supervisado
+Un modelo que aprende de ejemplos previos para predecir resultados futuros
+
+Doble Propósito
+Sirve tanto para *clasificación* (predecir categorías) como para *regresión* (predecir valores continuos)
+
+Árboles de Decisión: Tu Brújula en el Mundo de los Datos
+Poderosa y Versátil
+Una herramienta para transformar datos complejos en decisiones claras y accionables
+Interpretable
+Su claridad los hace ideales para entender el "por qué" detrás de cada predicción
+Robusta con Ensembles
+Combinados con técnicas avanzadas, ofrecen alta precisión y robustez
+*¡La clave para navegar la complejidad y extraer valor real de tus datos!*
+
+La Estructura de un Árbol: De la Raíz a las Hojas
+01
+Nodo Raíz
+El punto de partida que representa toda la población o conjunto de datos completo
+02
+Nodos Intermedios
+Preguntas sobre atributos (características) de los datos. Cada respuesta dirige a un nuevo nodo
+03
+Ramas
+Conectan los nodos representando las posibles respuestas a cada pregunta
+04
+Nodos Terminales
+El final del camino, donde se encuentra la decisión o predicción final
+
+¿Cómo Funcionan? El Arte de Dividir Datos
+El árbol divide recursivamente los datos basándose en los atributos para crear nodos lo más "puros" posible (con datos de una sola clase).
+Se utilizan métricas como la *Ganancia de Información* o el *Índice de Gini* para decidir qué atributo usar en cada división.
+El objetivo: minimizar la "impureza" o maximizar la "ganancia" en cada paso del proceso.
+
+Ventajas: La Claridad y Flexibilidad de un Árbol
+Fáciles de Interpretar y Visualizar
+Su estructura gráfica es intuitiva, como un diagrama de flujo que cualquiera puede entender
+Poca Preparación de Datos
+No requieren normalización o creación de variables dummy complejas, simplificando el proceso
+Manejan Datos Mixtos
+Trabajan con datos numéricos y categóricos, aunque algunas implementaciones tienen limitaciones
+Identifican Variables Clave
+Ayudan a entender qué características son más relevantes para las predicciones
+"Caja Blanca"
+Las reglas de decisión son explícitas y fáciles de explicar a cualquier audiencia
+
+Desventajas: Los Riesgos del Árbol
+
+Sensibilidad a Ruido
+Pequeñas variaciones en datos ruidosos o desbalanceados pueden generar árboles muy diferentes
+
+Tendencia al Overfitting
+Pueden volverse demasiado complejos y ajustarse demasiado a los datos de entrenamiento
+
+Inestabilidad
+Cambios mínimos en los datos pueden alterar drásticamente la estructura del árbol
+
+Técnicas para Potenciar los Árboles: Evitando el Overfitting
+
+Poda (Pruning)
+Eliminar ramas o nodos que no aportan valor predictivo para simplificar el árbol y mejorar la generalización
+
+Profundidad Máxima
+Establecer límites en cuántas divisiones puede tener el árbol para controlar su complejidad
+
+Mínimo de Muestras
+Definir cuántos datos deben haber en un nodo terminal para evitar divisiones excesivas
+
+Ensembles Avanzados
+Combinar múltiples árboles (Bagging y Boosting) para mejorar robustez y precisión
+
+Aplicaciones en Ciencia de Datos: Más Allá de la Teoría
+Diagnóstico Médico
+Predecir la probabilidad de enfermedad basándose en síntomas y factores de riesgo
+Predicción Meteorológica
+Pronosticar el tiempo según variables ambientales y patrones históricos
+Análisis de Riesgo Crediticio
+Evaluar la probabilidad de impago de un cliente para tomar decisiones de préstamo
+Segmentación de Clientes
+Agrupar clientes según comportamiento de compra para estrategias personalizadas
+Detección de Fraude
+Identificar transacciones sospechosas y patrones inusuales en tiempo real
+
+Árboles de Decisión en Python
+La implementación de árboles de decisión en Python es un proceso directo gracias a librerías especializadas que facilitan la manipulación de datos y el modelado predictivo.
+
+scikit-learn
+Librería principal para el entrenamiento, evaluación y visualización de modelos de árboles de decisión.
+
+pandas & numpy
+Fundamentales para la limpieza, estructuración y preprocesamiento eficiente de los datasets.
+Pasos para la implementación
+
+ 1.
+    Cargar datos con pandas.
+
+ 1.
+    Preprocesar y dividir el conjunto en entrenamiento y prueba.
+
+ 1.
+    Importar |DecisionTreeClassifier| desde |sklearn.tree|.
+
+ 1.
+    Entrenar el modelo con el método |fit()| y realizar predicciones con |predict()|.
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma
+
+
+

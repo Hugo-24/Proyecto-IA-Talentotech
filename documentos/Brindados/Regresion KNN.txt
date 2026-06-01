@@ -1,0 +1,116 @@
+<https://gamma.app/>
+
+Regresión KNN: Los Vecinos Más Cercanos
+
+Regresión KNN: Los Vecinos Más Cercanos
+Una técnica de aprendizaje automático intuitiva que predice valores basándose en datos similares
+
+Idea Principal: El Poder de la Proximidad
+
+Identifica Similitudes
+Busca los datos más parecidos a tu caso
+
+Selecciona Vecinos
+Elige los K ejemplos más cercanos
+
+Calcula Promedio
+Promedia los valores de esos vecinos
+Es como preguntar a tus vecinos cuánto vale su casa y usar esa información para estimar la tuya.
+
+Dime Quiénes Son Tus Vecinos...
+
+    "Dime quiénes son tus vecinos más cercanos y te diré cuánto vales."
+
+La regresión KNN no aprende una fórmula compleja. Simplemente compara con ejemplos pasados y usa la información de casos similares para hacer predicciones.
+
+¿Qué Significa "K"?
+K = 1
+Solo considera el vecino más cercano
+*Menos estable* pero más sensible a cambios
+K = 5
+Toma 5 vecinos y promedia sus valores
+*Más robusto* y menos sensible al ruido
+El valor de K es un *parámetro clave* que debes elegir cuidadosamente.
+
+Ejemplo Rápido: Calculando el Promedio
+01
+Identifica los Vecinos
+Tienes K = 3 vecinos más cercanos con valores: 10, 12, 14
+02
+Suma los Valores
+10 + 12 + 14 = 36
+03
+Calcula el Promedio
+36 ÷ 3 = *12*
+
+*Resultado:* El valor predicho es 12
+
+Visualiza el Proceso
+
+Coloca el Punto
+Ubica el nuevo dato en el espacio
+
+Mide Distancias
+Calcula qué puntos están más cerca
+
+Selecciona Vecinos
+Elige los K más cercanos
+
+Ejemplo con Manchas de Color
+Punto 1
+Valor: *12*
+Punto 2
+Valor: *14*
+Punto 3
+Valor: *16*
+Para K = 3, tomas los 3 vecinos más cercanos al punto de predicción:
+(12+14+16)÷3=14(12 + 14 + 16) \div 3 = 14
+
+(12+14+16)÷3=14
+El valor estimado es *14*
+
+Ejemplo Práctico: Prediciendo Precio de Casa
+*Tamaño (m²)*
+	
+*Precio*
+50
+	
+100
+60
+	
+120
+70
+	
+140
+90
+	
+180
+
+Quieres predecir el precio de una casa de *65 m²*
+
+Resolviendo el Ejemplo Paso a Paso
+
+Calcular Distancias
+|65-50|=15 • |65-60|=5 • |65-70|=5 • |65-90|=25
+
+Seleccionar K=2 Vecinos
+Los más cercanos: 60 m² (precio 120) y 70 m² (precio 140)
+
+Calcular Promedio
+(120 + 140) ÷ 2 = *130*
+
+Características Clave de KNN
+Sin Aprendizaje Explícito
+No crea una fórmula, solo usa ejemplos existentes
+Basado en Memoria
+Guarda todos los datos y los consulta cuando necesita predecir
+Intuitivo y Flexible
+Fácil de entender y se adapta a diferentes tipos de datos
+KNN es perfecto para comenzar con aprendizaje automático porque su lógica es *extremadamente intuitiva*.
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma
+

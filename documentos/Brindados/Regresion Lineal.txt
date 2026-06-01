@@ -1,0 +1,99 @@
+<https://gamma.app/>
+
+Regresión Lineal
+
+Regresión Lineal
+El algoritmo que predice números trazando la línea recta más inteligente posible.
+
+¿Qué es la Regresión Lineal?
+Un algoritmo de *aprendizaje supervisado* que predice valores continuos (como precios, temperaturas o ventas) estableciendo una relación lineal entre variables.
+Funciona encontrando la *mejor línea recta* que pasa por los datos, permitiendo predecir valores futuros con base en patrones existentes.
+
+La Intuición: La Línea de Mejor Ajuste
+Imagina que tienes puntos de datos dispersos en un gráfico. La regresión lineal encuentra la línea recta que mejor representa la tendencia general de estos puntos.
+Cada punto representa una observación real, y la línea te permite *predecir valores* para nuevos casos.
+
+La Fórmula Matemática
+
+1
+Entrada (x)
+Valor conocido que usamos para predecir
+
+2
+Proceso
+Aplicamos la fórmula lineal
+
+3
+Predicción (y)
+Valor estimado resultante
+y=mx+by = mx + b
+
+y=mx+b
+Donde *m* es la pendiente (inclinación de la línea) y *b* es la intersección (donde cruza el eje Y).
+
+Ejemplo Práctico: Horas de Estudio vs Nota
+El Escenario
+Analizamos datos de 50 estudiantes registrando sus horas de estudio y sus notas del examen.
+El Resultado
+La línea de regresión revela: *a mayor estudio, mejor nota*. Por ejemplo, 4 horas de estudio podrían predecir una nota de 75 puntos.
+
+¿Por Qué es el Algoritmo Más Usado?
+
+Interpretable
+La relación entre variables es directa y fácil de entender.
+
+Computacionalmente Eficiente
+Funciona rápido incluso con grandes conjuntos de datos.
+
+Base Fundamental
+Sirve como punto de partida para algoritmos más complejos.
+
+Aplicaciones en el Mundo Real
+Estimación de Precios
+Predice el valor de propiedades inmobiliarias basándose en tamaño, ubicación y características.
+Predicción de Ventas
+Anticipa ingresos futuros considerando variables como publicidad, temporada y tendencias.
+Análisis Médico
+Estima resultados de salud como peso corporal ideal o riesgo de enfermedades según factores.
+
+Ventajas y Limitaciones
+✓ Ventajas
+
+  *
+    Fácil de implementar e interpretar
+
+  *
+    Requiere pocos datos para funcionar
+
+  *
+    Proporciona resultados rápidos
+
+  *
+    Base para entender modelos complejos
+
+⚠ Limitaciones
+
+  *
+    Solo modela relaciones lineales
+
+  *
+    Sensible a valores atípicos
+
+  *
+    Requiere que las variables estén correlacionadas
+
+
+Conclusiones
+El Punto de Partida
+La regresión lineal es el algoritmo más fundamental para predicciones numéricas.
+Intuitivo y Práctico
+Su interpretación visual y matemática lo hace ideal para comenzar en ciencia de datos.
+Herramienta Versátil
+Se aplica en estadística, negocios, economía, medicina y muchas otras áreas.
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma
+

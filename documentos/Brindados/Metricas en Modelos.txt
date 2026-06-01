@@ -1,0 +1,166 @@
+<https://gamma.app/>
+
+Métricas de Evaluación en Modelos de Regresión y Clasificación
+
+Métricas de Evaluación en Modelos de Regresión y Clasificación
+Una guía completa para entender y aplicar las métricas fundamentales que determinan el éxito de tus modelos de machine learning
+
+¿Por qué medir el rendimiento de un modelo?
+
+Validar Predicciones
+Evaluar qué tan bien predice nuestro modelo datos nuevos y no vistos durante el entrenamiento
+
+Evitar Sobreajuste
+Prevenir que el modelo memorice datos de entrenamiento y mejorar su capacidad de generalización
+
+Elegir Métricas
+Seleccionar la métrica adecuada según el tipo de problema: regresión o clasificación
+La evaluación correcta es el puente entre un modelo experimental y una solución confiable en producción.
+
+Métricas Clave en Regresión: RMSE y MAE
+RMSE
+*Root Mean Squared Error*
+Raíz del error cuadrático medio que mide la desviación promedio en las unidades originales del problema
+RMSE=1n∑i=1n(yi−y^i)2\text{RMSE} = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i -
+\hat{y}_i)^2}
+
+RMSE=n1​i=1∑n​(yi​−y^​i​)2
+
+​
+MAE
+*Mean Absolute Error*
+Promedio de errores absolutos que indica el error promedio sin importar la dirección del error
+MAE=1n∑i=1n∣yi−y^i∣\text{MAE} = \frac{1}{n}\sum_{i=1}^{n}|y_i - \hat{y}_i|
+
+MAE=n1​i=1∑n​∣yi​−y^​i​∣
+
+*Ejemplo práctico:* En predicción de precios de casas con RMSE=0.32 y MAE=0.25, los errores se expresan en miles de dólares. El RMSE más alto indica presencia de algunos errores grandes.
+
+Interpretación Visual del RMSE
+Penalización Cuadrática
+RMSE penaliza más los errores grandes que MAE debido a la elevación al cuadrado, haciéndolo sensible a valores atípicos
+Detección de Desviaciones
+Ideal para detectar grandes desviaciones en predicciones cuando estos errores son particularmente costosos
+Mientras MAE trata todos los errores por igual, RMSE da mayor peso a predicciones con errores significativos.
+
+Métricas Clave en Clasificación
+
+Precisión
+Proporción de predicciones positivas correctas sobre todas las positivas predichas. Responde: ¿de lo que predije como positivo, cuánto acerté?
+
+Recall (Sensibilidad)
+Proporción de positivos reales correctamente identificados. Responde: ¿de todos los positivos reales, cuántos detecté?
+
+Accuracy (Exactitud)
+Porcentaje total de predicciones correctas, tanto positivas como negativas, sobre el total de casos
+
+La Matriz de Confusión: Base para Métricas de Clasificación
+Verdaderos Positivos (TP)
+Casos positivos correctamente predichos como positivos
+Verdaderos Negativos (TN)
+Casos negativos correctamente predichos como negativos
+Falsos Positivos (FP)
+Casos negativos incorrectamente predichos como positivos (Error Tipo I)
+Falsos Negativos (FN)
+Casos positivos incorrectamente predichos como negativos (Error Tipo II)
+
+Cálculo de Métricas desde la Matriz de Confusión
+1
+Precisión
+Precisioˊn=TPTP+FP\text{Precisión} = \frac{TP}{TP + FP}
+
+Precisioˊn=TP+FPTP​
+Mide la calidad de las predicciones positivas
+2
+Recall
+Recall=TPTP+FN\text{Recall} = \frac{TP}{TP + FN}
+
+Recall=TP+FNTP​
+Mide la capacidad de encontrar todos los positivos
+3
+Accuracy
+Accuracy=TP+TNTP+TN+FP+FN\text{Accuracy} = \frac{TP + TN}{TP + TN + FP + FN}
+
+Accuracy=TP+TN+FP+FNTP+TN​
+Mide el rendimiento general del modelo
+
+*Ejemplo:* En detección de spam, una precisión alta evita falsos positivos, es decir, no marca correos legítimos como spam y evita perder mensajes importantes.
+
+¿Cuándo usar cada métrica?
+
+Accuracy
+Útil cuando las clases están balanceadas y todos los errores tienen el mismo costo
+
+Recall
+Prioritario en detección de enfermedades donde debemos evitar falsos negativos a toda costa
+
+Precisión
+Importante en detección de fraudes donde queremos minimizar falsas alarmas
+
+F1 Score
+Balance armónico entre precisión y recall, ideal para clases desbalanceadas
+
+Comparación de Métricas: Regresión vs Clasificación
+*Métrica*
+	
+*Fórmula*
+	
+*Tipo*
+	
+*Caso de Uso*
+RMSE
+	
+√(Σ(y-ŷ)²/n)
+	
+Regresión
+	
+Precios, temperaturas
+MAE
+	
+Σ|y-ŷ|/n
+	
+Regresión
+	
+Distancias, tiempos
+Precisión
+	
+TP/(TP+FP)
+	
+Clasificación
+	
+Detección de fraude
+Recall
+	
+TP/(TP+FN)
+	
+Clasificación
+	
+Diagnóstico médico
+Accuracy
+	
+(TP+TN)/Total
+	
+Clasificación
+	
+Clases balanceadas
+
+Conclusión: Elegir la métrica correcta es clave para el éxito
+Entender el Problema
+Analizar el contexto y el impacto real de cada tipo de error
+
+Usar Matriz de Confusión
+Realizar análisis profundo en clasificación para identificar patrones de error
+
+Interpretar RMSE y MAE
+Evaluar modelos de regresión considerando sensibilidad a outliers
+
+Mejorar Continuamente
+Medir, comparar y optimizar el modelo para mejores resultados
+
+La elección correcta de métricas transforma datos en decisiones accionables y modelos confiables.
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma

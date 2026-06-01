@@ -1,0 +1,85 @@
+<https://gamma.app/>
+
+Ciclo de Vida de un Proyecto de IA
+
+ Ciclo de Vida de un Proyecto de IA
+Un proyecto de IA sigue etapas clave para garantizar su éxito. Desde la definición del problema hasta el mantenimiento continuo. Cada fase es vital para maximizar el valor generado.
+edwin villa
+
+por edwin villa
+
+Última edición hace alrededor de 1 año
+
+1. Pregunta de Negocio: Definiendo el Problema
+Objetivo
+Comprender el problema y cómo la IA puede ayudar.
+Tareas
+
+  *
+    Reunirse con stakeholders.
+
+  *
+    Definir la pregunta de negocio.
+
+  *
+    Identificar objetivos clave.
+
+2. Recolección y Limpieza de Datos: Preparando la Información
+Recolección
+Obtener datos relevantes de diversas fuentes.
+Limpieza
+Asegurar la calidad de los datos eliminando inconsistencias.
+
+3. Almacenamiento de Datos: Gestionando la Información
+Objetivo
+Gestionar datos para facilitar el acceso durante el desarrollo.
+Tareas
+
+  *
+    Elegir plataformas de almacenamiento.
+
+  *
+    Organizar datos para acceso eficiente.
+
+4. Definición y Entrenamiento del Modelo: Construyendo la IA
+Definición
+Elegir el modelo de IA más adecuado.
+Entrenamiento
+Usar datos para entrenar el modelo seleccionado.
+
+5. Validación del Modelo: Asegurando la Eficacia
+
+1
+Objetivo
+Evaluar el desempeño del modelo con datos no vistos.
+
+2
+Tareas
+
+  *
+    Evaluar con datos de validación.
+
+  *
+    Medir el rendimiento.
+
+  *
+    Ajustar el modelo.
+
+6. Despliegue y Mantenimiento: Implementando y Mejorando
+Despliegue
+Implementar el modelo en producción para generar valor.
+Mantenimiento
+Asegurar el correcto funcionamiento y adaptación del modelo.
+
+Conclusiones: Claves para el Éxito en IA
+Definición clara del problema.
+Datos de calidad.
+Validación rigurosa.
+Monitoreo continuo.
+
+Hecho con
+
+<https://gamma.app/>
+
+Gamma
+
