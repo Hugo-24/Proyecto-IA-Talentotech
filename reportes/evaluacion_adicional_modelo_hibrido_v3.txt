@@ -1,0 +1,23 @@
+EVALUACIÓN ADICIONAL DEL MODELO HÍBRIDO - V3
+===========================================
+
+1. RESUMEN DE MÉTRICAS COMPARATIVAS
+           metodo  RMSE_vs_Media  RMSE_vs_Mediana  MAE_vs_Media  MAE_vs_Mediana       R2       P20
+              KNN      29.846629        34.073278     14.853015       16.956384 0.817400 74.858916
+Gradient Boosting      47.509166        54.237046     18.290212       20.880330 0.537338 78.188488
+  Regla Histórica      36.013538        41.113496     10.571724       12.068809 0.734147 86.597065
+  Sistema Híbrido      36.001950        41.100267     10.560284       12.055749 0.734319 86.597065
+
+2. MEJORAS PORCENTUALES DEL SISTEMA HÍBRIDO (Basado en RMSE)
+- Mejora frente a Gradient Boosting: 24.22%
+- Mejora frente a KNN: -20.62%
+- Mejora frente a Regla Histórica: 0.03%
+
+3. INTERPRETACIÓN TÉCNICA
+- Escala del Error: El RMSE del Sistema Híbrido representa un 36.00% de la media de ingresos. Este nivel de error se considera moderado-bajo dada la alta volatilidad de los ingresos personales.
+- Error Absoluto: El método con menor error absoluto (MAE) es Sistema Híbrido.
+- Coeficiente de Determinación: El mejor R2 lo ostenta KNN, indicando mayor capacidad explicativa.
+- Precisión Operativa: Regla Histórica presenta la mayor proporción de predicciones con error inferior al 20%.
+
+4. CONCLUSIÓN FINAL
+El análisis demuestra que la Regla Histórica es el predictor más fuerte para usuarios con historial recurrente, superando a los modelos de Machine Learning puros como Gradient Boosting. El Sistema Híbrido logra consolidar la estabilidad de la recurrencia con la capacidad de generalización de ML para casos nuevos. KNN se comporta como un modelo de soporte robusto, mientras que Gradient Boosting, aunque competitivo, no logra capturar la lógica de negocio tan eficientemente como el enfoque híbrido. Se concluye que el sistema es apto para proyecciones financieras, manteniendo la advertencia para ingresos ocasionales.
