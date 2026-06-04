@@ -1,0 +1,126 @@
+{
+    "variables_num": [
+        "edad_persona",
+        "experiencia_laboral_anios",
+        "anio",
+        "mes",
+        "trimestre"
+    ],
+    "variables_cat": [
+        "nivel_educativo",
+        "tipo_contrato",
+        "sector_economico",
+        "ingreso_recurrente",
+        "frecuencia_ingreso",
+        "categoria_ingreso",
+        "detalle_ingreso",
+        "medio_recepcion",
+        "ocupacion_persona",
+        "ciudad"
+    ],
+    "columnas_excluidas": [
+        "identificador_persona",
+        "fecha_ingreso"
+    ],
+    "categorias_validas": {
+        "nivel_educativo": [
+            "Tecn\u00f3logo",
+            "Bachiller",
+            "Posgrado",
+            "Universitario",
+            "T\u00e9cnico"
+        ],
+        "tipo_contrato": [
+            "Independiente",
+            "Fijo",
+            "Sin contrato",
+            "No aplica",
+            "Indefinido",
+            "Prestaci\u00f3n de servicios"
+        ],
+        "sector_economico": [
+            "Comercio",
+            "Otro",
+            "Inmobiliario",
+            "Salud",
+            "Tecnolog\u00eda",
+            "Transporte",
+            "Servicios",
+            "Financiero"
+        ],
+        "ingreso_recurrente": [
+            "S\u00ed",
+            "No"
+        ],
+        "frecuencia_ingreso": [
+            "Mensual",
+            "Ocasional",
+            "Anual"
+        ],
+        "categoria_ingreso": [
+            "Rentabilidad de inversiones",
+            "Salario formal",
+            "Rentas",
+            "Donaciones",
+            "Otros ingresos",
+            "Ingreso informal"
+        ],
+        "detalle_ingreso": [
+            "Intereses cuenta",
+            "Salario empresa",
+            "Arriendo apartamento",
+            "Servicio independiente",
+            "Apoyo familiar",
+            "Reembolso",
+            "Ingreso extraordinario",
+            "Trabajo freelance",
+            "Renta de local",
+            "Rendimiento CDT",
+            "Venta ocasional",
+            "Premio",
+            "Regalo",
+            "Sin detalle",
+            "Contrato laboral"
+        ],
+        "medio_recepcion": [
+            "Efectivo",
+            "Transferencia bancaria",
+            "Nequi",
+            "Otro",
+            "Daviplata"
+        ],
+        "ocupacion_persona": [
+            "Arrendador",
+            "Empleado formal",
+            "Independiente",
+            "Mixto",
+            "Inversionista",
+            "Otro"
+        ],
+        "ciudad": [
+            "Pereira",
+            "Manizales",
+            "Barranquilla",
+            "Bucaramanga",
+            "Cartagena",
+            "Otra",
+            "Cali"
+        ]
+    },
+    "cortes_rango": {
+        "P33": 1773101.0,
+        "P66": 4172107.4
+    },
+    "mejor_modelo": "GBR",
+    "metricas_mejor_modelo": {
+        "MAE": 1647017.726762369,
+        "RMSE": 2276043.9167144597,
+        "R2": 0.47240740026945105,
+        "Error_Pct_Promedio": 122.37729245520212,
+        "Error_Pct_Mediano": 37.406823255560354,
+        "Error_<=20%": 23.914774990043806,
+        "Modelo": "GBR"
+    },
+    "version": "v4",
+    "nota": "Consolidaci\u00f3n simple"
+}

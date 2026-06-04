@@ -1,0 +1,21 @@
+1. ANÁLISIS DESCRIPTIVO
+Registros: 30065, Promedio: 3690530.96, Mediana: 2935361.00
+
+2. ANÁLISIS DIAGNÓSTICO
+Categoría Top: Salario formal
+Ciudad Top: Manizales
+Sector Top: Tecnología
+
+3. ANÁLISIS CAUSAL EXPLORATORIO
+Con datos sintéticos y observacionales no se puede demostrar causalidad real. Solo se pueden identificar asociaciones e hipótesis exploratorias.
+Hipótesis: Mayor nivel educativo e inteligencia en gasto se asocian con salud financiera.
+
+4. ANÁLISIS PREDICTIVO PRELIMINAR
+MAE Baseline Mediana: 2271826.06
+Error <= 20% (Mediana): 15.56%
+
+5. ANÁLISIS PRESCRIPTIVO
+Recomendación: Usar MAE como métrica central para evitar penalización excesiva de outliers en modelado.
+
+6. PREPARACIÓN PARA EL MODELADO
+Variables listas: ['fecha_ingreso', 'identificador_persona', 'edad_persona', 'nivel_educativo', 'experiencia_laboral_anios', 'tipo_contrato', 'sector_economico', 'ingreso_recurrente', 'frecuencia_ingreso', 'categoria_ingreso', 'detalle_ingreso', 'medio_recepcion', 'ocupacion_persona', 'ciudad', 'anio', 'mes', 'trimestre', 'valor_ingreso']

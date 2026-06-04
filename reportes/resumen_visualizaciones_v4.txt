@@ -1,0 +1,10 @@
+01. Distribución total: Forma de los ingresos.
+02. P99: Distribución sin extremos.
+03. Boxplot: Dispersión y outliers.
+04. Boxplot Cat: Comparativa de variabilidad.
+05. Conteo: Volumen de datos por categoría.
+06. Promedio Cat: Rentabilidad por fuente.
+07. Promedio Ocup: Ingreso según rol laboral.
+08. Promedio Edu: Relación formación/ingreso.
+09. Evolución: Tendencias temporales.
+10. Correlación: Relación entre variables numéricas.

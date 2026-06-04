@@ -1,0 +1,6 @@
+Registros iniciales: 30069
+Inconsistencias iniciales: 106
+Inconsistencias finales: 0
+Nulos finales: 0
+Duplicados finales: 0
+Dataset listo para análisis y modelado.
